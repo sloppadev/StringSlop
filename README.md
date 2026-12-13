@@ -1,8 +1,16 @@
-# StringSlop
-#### Font version of the "Stylized" AI Slop Poster Texts 😭
-
-## ❗ This Font is Open Source & Completely Free To Use
-
-This Repo & Everything in it is Completely Free To Use, No need to give credit at all ✔️
-
+# String Slop
 <img width="750" height="422" alt="logo_gif" src="https://github.com/user-attachments/assets/89df815b-9f8a-49ac-b69c-d36d4ee919e8" />
+
+## 📎 Font version of the "stylized" AI slop poster text
+
+### You know that weird, stringy, overly stylized lettering every image generator spits out when you try to make a poster? I turned that shit into an actual font so you can type with it normally. I dont really think that you should use this because of how shit it looks. You can use for making memes tho :d
+
+
+## ⬇️ Install
+### Download `StringSlop.ttf`, double click it, and hit **Install**. Works on Windows and Mac.
+
+## ❔ Why
+### Mostly for memes, thumbnails, and ironic posters. The kerning is probably scuffed, use it at your own risk.
+
+## 📁 License
+### Do whatever you want with it. Fully Open Source & No credit needed at all.
